@@ -1,6 +1,9 @@
 Welcome to EpiBOX! 
 
-In this wiki we will adress the common steps towards a functional epibox system. PyEpiBox is one of three functional parts of EpiBOX. 
+In this wiki we will adress the common steps towards a functional epibox system. 
+
+EpiBOX is composed of three elements as illustrated in [Figure 1](https://www.frontiersin.org/articles/10.3389/fninf.2022.837278/full#F1): EpiBOX Core, PyEpiBOX and the EpiBOX App
+![](https://www.frontiersin.org/files/Articles/837278/fninf-16-837278-HTML-r1/image_m/fninf-16-837278-g001.jpg)
 
 # TroubleShooting Raspberry Pi
 
