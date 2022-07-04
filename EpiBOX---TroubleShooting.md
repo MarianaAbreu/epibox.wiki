@@ -14,7 +14,7 @@ Newest version:
 ## PyEpiBOX
 
 PyEpiBOX is a python package that contains the acquisition software. Integration with the biosignal acquisition system is provided through a Python API. Having compatibility and extensibility as design requirements, to adapt the platform to other open-access biosignal acquisition devices, only minor adaptations are required in PyEpiBOX (i.e., substituting API commands). 
-Newest version: [https://pypi.org/project/epibox/](EpiBOX 1.1.11)
+Newest version: <[https://pypi.org/project/epibox/](EpiBOX 1.1.11)>
 
 ## EpiBOX App
 The EpiBOX App was developed using the Dart language under a high-level programming framework called Flutter and is designed to maximize intuitive use and flexibility. The main screen has four interchangeable tabs, that enable the user to freely explore the functionalities (e.g., checking configurations during an ongoing acquisition). Nevertheless, EpiBOX App also prevents the user from skipping steps or mistakenly performing actions out of order.
